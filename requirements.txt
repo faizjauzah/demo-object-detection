@@ -4,6 +4,8 @@ pandas==2.3.3
 plotly==6.6.0
 pillow==10.4.0
 numpy==1.26.4
+# pyarrow >= 26 butuh NumPy 2, sedangkan torch 2.2.2 butuh NumPy 1.x
+pyarrow==25.0.1
 opencv-python-headless==4.11.0.86
 huggingface_hub
 safetensors

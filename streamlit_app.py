@@ -105,13 +105,14 @@ with col_param1:
     jenis_dataset = st.radio(
         "Pilih Sumber Dataset:",
         ("Dataset Parsial", "Dataset Menyeluruh"),
+        index=1,
         horizontal=True,
         help="Pilih dataset mana yang model/metriknya ingin ditampilkan."
     )
 
 with col_param2:
     # Slider untuk memilih rasio data berlabel
-    rasio_label = st.slider("Rasio Data Berlabel (%)", min_value=10, max_value=100, step=10)
+    rasio_label = st.slider("Rasio Data Berlabel (%)", min_value=10, max_value=100, value=50, step=10)
 
 # Menentukan folder berdasarkan pilihan dataset
 if jenis_dataset == "Dataset Parsial":
